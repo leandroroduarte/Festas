@@ -11,6 +11,7 @@ public class AppDbContext : DbContext
 
     public DbSet<Usuario> Usuarios { get; set; }
     public DbSet<Produto> Produtos { get; set; }
+    public DbSet<Chamado> Chamados { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
